@@ -1,0 +1,20 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background-color: #f1f5f9; color: #1e293b; min-height: 100vh; display: flex; flex-direction: column; }
+.app-header { background-color: #0f766e; color: #ffffff; text-align: center; padding: 2rem 1rem 1.5rem; }
+.app-header h1 { font-size: 1.9rem; margin-bottom: 0.35rem; }
+.back-link { display: inline-block; margin-top: 0.75rem; color: #ccfbf1; text-decoration: none; font-weight: 500; }
+.back-link:hover { text-decoration: underline; }
+.container { max-width: 620px; width: 100%; margin: 2rem auto; padding: 0 1rem; flex: 1; }
+.converter-card { background-color: #ffffff; border-radius: 12px; padding: 1.75rem; box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08); display: flex; flex-direction: column; gap: 1.1rem; }
+.field-group { display: flex; flex-direction: column; gap: 0.35rem; flex: 1; }
+.field-group label { font-weight: 600; font-size: 0.95rem; color: #334155; }
+.field-group input, .field-group select { padding: 0.7rem 0.9rem; border: 2px solid #cbd5e1; border-radius: 8px; font-size: 1rem; background-color: #ffffff; }
+.units-row { display: flex; align-items: flex-end; gap: 0.75rem; }
+.swap-btn { background-color: #0f766e; color: #ffffff; border: none; border-radius: 8px; width: 44px; height: 44px; font-size: 1.3rem; cursor: pointer; flex-shrink: 0; }
+.swap-btn:hover { background-color: #115e59; }
+.error-message { color: #dc2626; font-size: 0.9rem; min-height: 1.2rem; }
+.result-box { background-color: #f0fdfa; border: 2px solid #99f6e4; border-radius: 10px; padding: 1.1rem; text-align: center; }
+.result-label { display: block; font-size: 0.9rem; color: #0f766e; font-weight: 600; margin-bottom: 0.25rem; }
+.result-value { font-size: 1.5rem; font-weight: 700; color: #134e4a; }
+.app-footer { text-align: center; padding: 1rem; background-color: #e2e8f0; color: #475569; font-size: 0.9rem; }
+@media (max-width: 520px) { .units-row { flex-direction: column; align-items: stretch; } .swap-btn { width: 100%; } }

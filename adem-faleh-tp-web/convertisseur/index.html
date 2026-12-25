@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Convertisseur d'unités &amp; devises — Adem Faleh</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="app-header">
+    <h1>Convertisseur Multi-Catégories</h1>
+    <p>Longueur, masse, température et devises (TND, EUR, USD)</p>
+    <nav aria-label="Navigation principale">
+      <a href="../index.html" class="back-link">&larr; Retour à l'accueil</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="converter-card" aria-label="Formulaire de conversion">
+      <div class="field-group">
+        <label for="category">Catégorie</label>
+        <select id="category">
+          <option value="length">Longueur</option>
+          <option value="mass">Masse</option>
+          <option value="temperature">Température</option>
+          <option value="currency">Devises</option>
+        </select>
+      </div>
+      <div class="field-group">
+        <label for="input-value">Valeur à convertir</label>
+        <input type="number" id="input-value" step="any" placeholder="Entrez une valeur numérique" value="1">
+      </div>
+      <div class="units-row">
+        <div class="field-group">
+          <label for="from-unit">De</label>
+          <select id="from-unit"></select>
+        </div>
+        <button type="button" id="swap-btn" class="swap-btn" aria-label="Inverser les unités">&#8646;</button>
+        <div class="field-group">
+          <label for="to-unit">Vers</label>
+          <select id="to-unit"></select>
+        </div>
+      </div>
+      <p id="error-message" class="error-message" role="alert"></p>
+      <div class="result-box" aria-live="polite">
+        <span class="result-label">Résultat :</span>
+        <output id="result-output" class="result-value">—</output>
+      </div>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <p>Projet 4 — Convertisseur d'unités &amp; devises | Adem Faleh — ESEN La Manouba</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

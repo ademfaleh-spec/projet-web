@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dar El Bey — Restaurant Méditerranéen</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header" id="accueil">
+    <nav class="navbar" aria-label="Navigation du restaurant">
+      <a href="#accueil" class="logo">Dar El Bey</a>
+      <button type="button" id="hamburger-btn" class="hamburger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-menu">
+        &#9776;
+      </button>
+      <ul id="nav-menu" class="nav-links">
+        <li><a href="../index.html">Accueil TP</a></li>
+        <li><a href="#carte">Carte</a></li>
+        <li><a href="#apropos">À propos</a></li>
+        <li><a href="#reservation">Réservation</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero">
+      <h1>Saveurs authentiques de la Méditerranée</h1>
+      <p>Cuisine tunisienne et méditerranéenne préparée avec des produits frais au cœur de La Manouba.</p>
+      <a href="#reservation" class="cta-btn">Réserver une table</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="carte" class="section">
+      <h2>Notre Carte</h2>
+      <div class="menu-grid">
+        <article class="dish-card">
+          <img src="images/plat1.svg" alt="Assiette de couscous royal tunisien">
+          <div class="dish-body">
+            <h3>Couscous Royal</h3>
+            <p>Semoule fine, agneau fondant, légumes de saison et pois chiches parfumés.</p>
+            <span class="price">24,000 TND</span>
+          </div>
+        </article>
+
+        <article class="dish-card">
+          <img src="images/plat2.svg" alt="Pizza artisanale cuite au feu de bois">
+          <div class="dish-body">
+            <h3>Pizza Artisanale</h3>
+            <p>Pâte fine maison, sauce tomate fraîche, mozzarella et basilic.</p>
+            <span class="price">18,500 TND</span>
+          </div>
+        </article>
+
+        <article class="dish-card">
+          <img src="images/plat3.svg" alt="Salade méditerranéenne fraîche">
+          <div class="dish-body">
+            <h3>Salade Méditerranéenne</h3>
+            <p>Tomates, concombres, olives, thon, fromage frais et huile d'olive extra vierge.</p>
+            <span class="price">14,000 TND</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="apropos" class="section about-section">
+      <h2>À propos de nous</h2>
+      <p>Fondé à La Manouba, <strong>Dar El Bey</strong> mêle convivialité, traditions culinaires tunisiennes et touches modernes. Chaque plat est préparé à la commande pour garantir fraîcheur et goût.</p>
+    </section>
+
+    <section id="reservation" class="section">
+      <h2>Réserver une table</h2>
+      <form id="reservation-form" class="reservation-form" novalidate>
+        <div class="form-group">
+          <label for="guest-name">Nom complet</label>
+          <input type="text" id="guest-name" placeholder="Votre nom">
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="res-date">Date</label>
+            <input type="date" id="res-date">
+          </div>
+          <div class="form-group">
+            <label for="guests">Nombre de personnes</label>
+            <input type="number" id="guests" min="1" max="20" value="2">
+          </div>
+        </div>
+        <p id="res-feedback" class="feedback" role="alert"></p>
+        <button type="submit" class="cta-btn">Confirmer la réservation</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>Horaires :</strong> Du mardi au dimanche, 12h00 – 23h00</p>
+    <p><strong>Adresse :</strong> Avenue de l'Université, La Manouba | <strong>Tél :</strong> +216 71 000 000</p>
+    <p>&copy; 2026 Dar El Bey — Projet 2 (Site de restaurant) | Adem Faleh</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

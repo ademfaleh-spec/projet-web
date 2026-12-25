@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pierre-Feuille-Ciseaux — Adem Faleh</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="app-header">
+    <h1>Pierre - Feuille - Ciseaux</h1>
+    <p>Affrontez l'ordinateur — Premier à 5 points gagne la partie !</p>
+    <nav aria-label="Navigation principale">
+      <a href="../index.html" class="back-link">&larr; Retour à l'accueil</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="game-card" aria-label="Zone de jeu">
+      <div class="scoreboard">
+        <div class="score-box"><span class="score-label">Joueur</span><span id="player-score" class="score-value">0</span></div>
+        <div class="score-box"><span class="score-label">Ordinateur</span><span id="computer-score" class="score-value">0</span></div>
+      </div>
+      <p id="round-result" class="round-result" aria-live="polite">Choisissez votre coup pour commencer !</p>
+      <div class="choices">
+        <button type="button" class="choice-btn" data-choice="pierre">&#9994; <span>Pierre</span></button>
+        <button type="button" class="choice-btn" data-choice="feuille">&#9995; <span>Feuille</span></button>
+        <button type="button" class="choice-btn" data-choice="ciseaux">&#9996;&#65039; <span>Ciseaux</span></button>
+      </div>
+      <div class="actions"><button type="button" id="reset-btn" class="reset-btn">Rejouer / Réinitialiser</button></div>
+      <section class="history-section" aria-labelledby="history-title">
+        <h2 id="history-title">Historique des manches</h2>
+        <ul id="history-list" class="history-list"></ul>
+      </section>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <p>Projet 5 — Jeu Pierre-Feuille-Ciseaux | Adem Faleh — ESEN La Manouba</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
